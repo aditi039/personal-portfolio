@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>My Projects | Aditi Priya</title>
+
+    <meta name="description"
+          content="Explore projects built by Aditi Priya using HTML, CSS, JavaScript and React.">
+
+    <link rel="stylesheet" href="css/common.css">
+
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<body>
+
+
+    <header class="navbar">
+        <a href="index.html" class="logo">Aditi<span>.</span></a>
+
+        <button class="menu-toggle"
+                id="menu-toggle"
+                aria-label="Toggle navigation"
+                aria-expanded="false">
+            <i class="fas fa-bars"></i>
+        </button>
+
+        <nav class="nav-links" id="nav-links">
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="project.html" class="active">Projects</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <section class="projects-hero">
+            <div class="hero-content">
+                <p class="section-label">MY WORK</p>
+
+                <h1>Things I've <span>Built.</span></h1>
+
+                <p>
+                    A collection of projects I've created while exploring
+                    web development, JavaScript and React. Each project
+                    represents something new I've learned and built.
+                </p>
+
+                <a href="#project-gallery" class="btn btn-primary">
+                    Explore Projects
+                    <i class="fas fa-arrow-down"></i>
+                </a>
+            </div>
+        </section>
+
+        <section class="projects-section" id="project-gallery">
+
+            <div class="section-heading">
+                <p class="section-label">MY PORTFOLIO</p>
+
+                <h2>Featured Projects</h2>
+
+                <p>
+                    A closer look at my work, experiments and learning journey.
+                </p>
+            </div>
+
+
+            <div class="projects-grid">
+
+
+                <article class="project-card featured-project">
+
+                    <div class="project-image">
+                        <img
+                            src="images/e-commerce.png"
+                            alt="React e-commerce website preview"
+                            loading="lazy"
+                            onerror="this.style.display='none'; this.parentElement.classList.add('image-missing');"
+                        >
+
+                        <span class="image-placeholder">
+                            <i class="fas fa-shopping-bag"></i>
+                            <span>Add your e-commerce screenshot</span>
+                        </span>
+
+                        <span class="project-number">01</span>
+                    </div>
+
+                    <div class="project-info">
+
+                        <div class="project-category">
+                            FEATURED PROJECT
+                        </div>
+
+                        <h3>E-commerce Website</h3>
+
+                        <p>
+                            A shopping website built with React, featuring
+                            product displays, a shopping cart and a checkout
+                            page.
+                        </p>
+
+                        <div class="project-tags">
+                            <span>React</span>
+                            <span>JavaScript</span>
+                            <span>CSS</span>
+                        </div>
+
+                    </div>
+                </article>
+
+
+                <article class="project-card">
+
+                    <div class="project-image">
+                        <img
+                            src="images/tic-tac-toe.png"
+                            alt="Tic-Tac-Toe game preview"
+                            loading="lazy"
+                            onerror="this.style.display='none'; this.parentElement.classList.add('image-missing');"
+                        >
+
+                        <span class="image-placeholder">
+                            <i class="fas fa-gamepad"></i>
+                            <span>Add your Tic-Tac-Toe screenshot</span>
+                        </span>
+
+                        <span class="project-number">02</span>
+                    </div>
+
+                    <div class="project-info">
+
+                        <div class="project-category">
+                            GAME DEVELOPMENT
+                        </div>
+
+                        <h3>Tic-Tac-Toe Game</h3>
+
+                        <p>
+                            A classic two-player game with an interactive
+                            board and JavaScript logic to determine the
+                            winner or a draw.
+                        </p>
+
+                        <div class="project-tags">
+                            <span>HTML</span>
+                            <span>CSS</span>
+                            <span>JavaScript</span>
+                        </div>
+
+                    </div>
+                </article>
+
+
+                <article class="project-card">
+
+                    <div class="project-image">
+                        <img
+                            src="images/length-converter.png"
+                            alt="Length Converter project preview"
+                            loading="lazy"
+                            onerror="this.style.display='none'; this.parentElement.classList.add('image-missing');"
+                        >
+
+                        <span class="image-placeholder">
+                            <i class="fas fa-arrows-left-right"></i>
+                            <span>Add your Length Converter screenshot</span>
+                        </span>
+
+                        <span class="project-number">03</span>
+                    </div>
+
+                    <div class="project-info">
+
+                        <div class="project-category">
+                            WEB DEVELOPMENT
+                        </div>
+
+                        <h3>Length Converter</h3>
+
+                        <p>
+                            A simple conversion tool that helps users convert
+                            measurements between different units quickly
+                            and easily.
+                        </p>
+
+                        <div class="project-tags">
+                            <span>HTML</span>
+                            <span>CSS</span>
+                            <span>JavaScript</span>
+                        </div>
+
+                    </div>
+                </article>
+
+
+                <article class="project-card">
+
+                    <div class="project-image">
+                        <img
+                            src="images/shapes-game.png"
+                            alt="Shapes Game project preview"
+                            loading="lazy"
+                            onerror="this.style.display='none'; this.parentElement.classList.add('image-missing');"
+                        >
+
+                        <span class="image-placeholder">
+                            <i class="fas fa-shapes"></i>
+                            <span>Add your Shapes Game screenshot</span>
+                        </span>
+
+                        <span class="project-number">04</span>
+                    </div>
+
+                    <div class="project-info">
+
+                        <div class="project-category">
+                            FRONTEND DEVELOPMENT
+                        </div>
+
+                        <h3>Shapes Game</h3>
+
+                        <p>
+                            A mini web project built to practise HTML and CSS
+                            while creating a visual and interactive
+                            experience.
+                        </p>
+
+                        <div class="project-tags">
+                            <span>HTML</span>
+                            <span>CSS</span>
+                        </div>
+
+                    </div>
+                </article>
+
+
+                <article class="project-card">
+
+                    <div class="project-image">
+                        <img
+                            src="images/cards-game.png"
+                            alt="Cards Game project preview"
+                            loading="lazy"
+                            onerror="this.style.display='none'; this.parentElement.classList.add('image-missing');"
+                        >
+
+                        <span class="image-placeholder">
+                            <i class="fas fa-clone"></i>
+                            <span>Add your Cards Game screenshot</span>
+                        </span>
+
+                        <span class="project-number">05</span>
+                    </div>
+
+                    <div class="project-info">
+
+                        <div class="project-category">
+                            FRONTEND DEVELOPMENT
+                        </div>
+
+                        <h3>Cards Game</h3>
+
+                        <p>
+                            A card-based mini project created to practise
+                            webpage layouts, styling and frontend
+                            development fundamentals.
+                        </p>
+
+                        <div class="project-tags">
+                            <span>HTML</span>
+                            <span>CSS</span>
+                        </div>
+
+                    </div>
+                </article>
+
+
+                <article class="project-card">
+
+                    <div class="project-image">
+                        <img
+                            src="images/chatbot.png"
+                            alt="JavaScript chatbot project preview"
+                            loading="lazy"
+                            onerror="this.style.display='none'; this.parentElement.classList.add('image-missing');"
+                        >
+
+                        <span class="image-placeholder">
+                            <i class="fas fa-comments"></i>
+                            <span>Add your chatbot screenshot</span>
+                        </span>
+
+                        <span class="project-number">06</span>
+                    </div>
+
+                    <div class="project-info">
+
+                        <div class="project-category">
+                            JAVASCRIPT
+                        </div>
+
+                        <h3>Interactive Chatbot</h3>
+
+                        <p>
+                            A beginner-friendly chatbot that responds to
+                            selected messages and demonstrates interactive
+                            JavaScript functionality.
+                        </p>
+
+                        <div class="project-tags">
+                            <span>HTML</span>
+                            <span>CSS</span>
+                            <span>JavaScript</span>
+                        </div>
+
+                    </div>
+                </article>
+
+
+            </div>
+        </section>
+
+
+        <section class="projects-cta">
+
+            <p class="section-label">HAVE AN IDEA?</p>
+
+            <h2>Let's build something <span>together.</span></h2>
+
+            <p>
+                I'm always interested in learning, collaborating and
+                exploring new ideas.
+            </p>
+
+            <a href="contact.html" class="btn btn-primary">
+                Get In Touch
+                <i class="fas fa-arrow-right"></i>
+            </a>
+
+        </section>
+
+    </main>
+
+
+    <footer class="footer">
+        <p>
+            &copy; <span id="year"></span> Aditi Priya.
+            Designed and built with care.
+        </p>
+
+        <a href="index.html">Back to Home ↑</a>
+    </footer>
+
+    <script src="script.js"></script>
+
+    <script>
+        const yearElement = document.getElementById("year");
+
+        if (yearElement) {
+            yearElement.textContent = new Date().getFullYear();
+        }
+
+        const menuToggle = document.getElementById("menu-toggle");
+        const navLinks = document.getElementById("nav-links");
+
+        if (menuToggle && navLinks) {
+            menuToggle.addEventListener("click", function () {
+                const isOpen = navLinks.classList.toggle("show");
+
+                menuToggle.setAttribute("aria-expanded", isOpen);
+
+                menuToggle.innerHTML = isOpen
+                    ? '<i class="fas fa-times"></i>'
+                    : '<i class="fas fa-bars"></i>';
+            });
+        }
+    </script>
+
+</body>
+</html>
